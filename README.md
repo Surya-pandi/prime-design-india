@@ -2,6 +2,8 @@
 
 This site is now a dynamic Next.js app.
 
+For a page-by-page source and editing map, see [`PAGES-ROADMAP.md`](PAGES-ROADMAP.md).
+
 ## Run
 
 ```bash

@@ -1,7 +1,7 @@
 import Script from "next/script";
 
 export const metadata = {
-  title: "Prime Design India Engineering Enterprises"
+  title: "Prime Design India Engineering"
 };
 
 export default function RootLayout({ children }) {

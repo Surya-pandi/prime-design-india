@@ -515,6 +515,11 @@ background: #cccccc;    color: #ffffff;
 .page-title{
     font-size:22px;
     color: #527992;
+    margin-bottom: 5px;
+}
+.content-section > .sub-title:first-child,
+.apply-section > .col-xs-12:first-child > .sub-title:first-child{
+    margin-top: 5px;
 }
 .content-section p{
     font-size: 17px;
